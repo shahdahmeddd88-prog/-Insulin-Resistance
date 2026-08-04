@@ -1,0 +1,11 @@
+.vercel/
+.env
+.env.local
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+
+knn_model.pkl
+certificate.pem
+.gradio/
