@@ -6,6 +6,5 @@ __pycache__/
 node_modules/
 .next/
 
-knn_model.pkl
 certificate.pem
 .gradio/
